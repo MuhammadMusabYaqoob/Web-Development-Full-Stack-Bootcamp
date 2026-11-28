@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* Element */
+        p{
+            /*propty = background-color or color*/
+            /* value = blak and white */
+            background-color: black;
+            color: white;
+            /* font-size: 20px; */
+            text-align: center;
+            letter-spacing: 10px;
+            /* line-height: 2px; */
+        }
+        /* class selector */
+        .para1{
+            background-color: green;
+        }
+        .para2{
+            background-color: olive;
+        }
+
+        /* id selector */
+        #home{
+            color: aqua;
+        }
+        #about{
+            color: blue;
+        }
+        #contact{
+            color: blueviolet;
+        }
+        
+        /* universal selector */
+        *{
+            font-size: 40px;
+        }
+
+        /* grouping selector */
+        #title, #description{
+            background-color: chocolate;
+        }
+
+
+        /* descendant selector */
+        .mysection a{
+            /* color: #FFBF00; */
+            color: rgb(0 255 0 / .5);
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <!--  -->
+        <p class="mylogo" style="font-family: Arial, Helvetica, sans-serif;">MyLogo</p>
+        <h5 class="para1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut enim eveniet et rem velit commodi error! Voluptatum aperiam, placeat asperiores quia fugit qui eius cupiditate sint natus corrupti possimus ab!</h5>
+        <h5 class="para2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, illo.</h5>
+        <section id="home">home</section>
+        <section id="about">about</section>
+        <section id="contact">contact</section>
+    </nav>
+
+    <span id="title">mytitle</span>
+    <span id="title">mydescritpion</span>
+    <section class="mysection">
+        <a href="">go to new file</a>
+    </section>
+</body>
+</html>

@@ -29,3 +29,9 @@
 - `<b>` vs `<strong>`, `<i>` vs `<em>`
 - What are attributes? why we need attributes?
 - What are internal links vs external links?
+- When I code wrong css or html why i didn't see error?
+- Box Bodel vs box-sizing
+- Margin  vs Paddding vs Gap
+- is Gap a only Flex Property
+- Pseudo class vs Pseudo Element
+- `display` block vs inline-block vs inline
