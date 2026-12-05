@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    padding: 0 150px;
+}
+main{
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    color: #E37218;
+    font-size: 72px;
+    font-family: Montserrat, sans-serif;
+    margin-bottom: 40px;
+}
+h3{
+    margin-bottom: 20px;
+}
+/* p{
+    margin: 0 200px 20px 200px;
+} */
+.background-image{
+    height: 500px;
+    width: 500px;
+    /* border: 2px solid red; */
+    border-radius: 50%;
+    background-image: url(./images/vvv.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 40px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.cards-items1,
+.cards-items2,
+.cards-items3,
+.cards-items4{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cards-items1{
+    background-color: #B0E4E6;
+}
+.cards-items2{
+    background-color: #B7CCE8;
+}
+.cards-items3{
+    background-color: #F4C39D;
+}
+.cards-items4{
+    background-color: #F5ADC3;
+}
+.cards-items1:hover{
+    background-color: white;
+    border: 2px solid #B0E4E6;
+    transition: ease-in-out 0.8;
+    transform: scale(0.2);
+}
+
+
+footer{
+    background-color: #333333;
+    width: 100%;
+    padding: 30px 0;
+    text-align: center;
+}
+footer span{
+    color: white;
+}
+footer span a{
+    color: lightblue;
+}
