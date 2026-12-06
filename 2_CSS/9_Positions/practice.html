@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            height: 2000px;
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        /* 1. Sticky Navbar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: #222;
+            color: white;
+            padding: 15px;
+            z-index: 10;
+        }
+
+        /* 2. Relative Parent + Absolute Child */
+        .product-card {
+            position: relative;
+            width: 220px;
+            height: 150px;
+            background: #f0f0f0;
+            margin: 40px;
+            padding: 20px;
+            border: 2px solid #ccc;
+        }
+
+        .sale-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: red;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        /* 3. Fixed Chat Button */
+        .chat-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: green;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">I am STICKY (Scroll down to see!)</div>
+
+    <div class="product-card">
+        <div class="sale-badge">50% OFF</div>
+        <h3>Cool Shoes</h3>
+        <p>The red badge is ABSOLUTE inside this RELATIVE card.</p>
+    </div>
+
+    <div class="chat-btn">Chat with us (FIXED)</div>
+
+</body>
+
+</html>
