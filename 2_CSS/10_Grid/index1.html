@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jghjkhkjhjkhjkjjkh</title>
+    <style>
+        .my-border{
+            border: 5px solid black;
+        }
+        .my-flex{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .my-padding{
+            padding: 20px;
+        }
+
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            background-color: grey;
+            padding: 10px 20px;
+            height: 500px;
+            width: 450px;
+        }
+        .header{
+            grid-column: span 3;
+        }
+
+        .sidebar{
+            grid-row: span 2;
+        }
+        .content-1{
+            grid-column: span 2;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header my-border my-flex my-padding" style="background-color: #806BDA;">HEADER
+        </div>
+        <div class="sidebar my-flex padding my-border" style="background-color: #37C9C2;">SIDEBAR</div>
+        <div class="content-1 my-border my-flex my-padding" style="background-color: #308EEA;">CONTENT-1</div>
+        <div class="conter-2 my-flex my-padding my-border" style="background-color: #308EEA;">CONTENT-2</div>
+        <div class="conter-3 my-flex my-padding my-border" style="background-color: #308EEA;">CONTENT-3</div>
+        <div class="footer header my-border my-flex my-padding" style="background-color: #8671D9;">FOOTER</div>
+    </div>
+
+</body>
+
+</html>

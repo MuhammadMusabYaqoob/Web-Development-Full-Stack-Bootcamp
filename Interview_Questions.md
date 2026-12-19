@@ -40,3 +40,4 @@
 - `display` block vs inline-block vs inline
 - Transition vs Transform
 - `fixed` vs `sticky` position
+- Explisit vs Implisit Grid Row
